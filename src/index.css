@@ -39,20 +39,24 @@ All colors MUST be HSL.
     --radius: 0.5rem;
 
     --sidebar-background: 0 0% 98%;
-
     --sidebar-foreground: 240 5.3% 26.1%;
-
     --sidebar-primary: 240 5.9% 10%;
-
     --sidebar-primary-foreground: 0 0% 98%;
-
     --sidebar-accent: 240 4.8% 95.9%;
-
     --sidebar-accent-foreground: 240 5.9% 10%;
-
     --sidebar-border: 220 13% 91%;
-
     --sidebar-ring: 217.2 91.2% 59.8%;
+
+    /* Brand & effects */
+    --brand: 258 85% 60%;
+    --brand-foreground: 0 0% 100%;
+    --gradient-primary: linear-gradient(135deg, hsl(var(--brand)), hsl(var(--brand) / 0.6));
+    --shadow-elegant: 0 12px 30px -12px hsl(var(--brand) / 0.25);
+    --shadow-glow: 0 0 36px hsl(var(--brand) / 0.35);
+
+    /* Motion tokens */
+    --transition-smooth: all 200ms cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-emphatic: all 350ms cubic-bezier(0.2, 0.8, 0.2, 1);
   }
 
   .dark {
@@ -91,6 +95,13 @@ All colors MUST be HSL.
     --sidebar-accent-foreground: 240 4.8% 95.9%;
     --sidebar-border: 240 3.7% 15.9%;
     --sidebar-ring: 217.2 91.2% 59.8%;
+
+    /* Brand & effects - dark adjustments */
+    --brand: 262 87% 66%;
+    --brand-foreground: 0 0% 100%;
+    --gradient-primary: linear-gradient(135deg, hsl(var(--brand) / 0.9), hsl(var(--brand) / 0.5));
+    --shadow-elegant: 0 18px 40px -16px hsl(var(--brand) / 0.35);
+    --shadow-glow: 0 0 48px hsl(var(--brand) / 0.45);
   }
 }
 
